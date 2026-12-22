@@ -1,0 +1,18 @@
+{"q": "Are you open on public holidays?", "source": "patient-guide.pdf", "page": 1, "must": "closed"}
+{"q": "How early should new patients arrive?", "source": "patient-guide.pdf", "page": 1, "must": "15 minutes early"}
+{"q": "How do I cancel an appointment?", "source": "patient-guide.pdf", "page": 1, "must": "24 hours"}
+{"q": "Is there an elevator at the entrance?", "source": "patient-guide.pdf", "page": 2, "must": "elevator"}
+{"q": "Can my 14 year old come without a parent?", "source": "patient-guide.pdf", "page": 2, "must": "under 16"}
+{"q": "Where do I download my medical records?", "source": "patient-guide.pdf", "page": 3, "must": "patient portal"}
+{"q": "Can I drink water before a fasting blood test?", "source": "lab-and-imaging.pdf", "page": 1, "must": "plain water"}
+{"q": "What time does the laboratory open?", "source": "lab-and-imaging.pdf", "page": 1, "must": "7:30"}
+{"q": "Do ultrasound scans have to be booked?", "source": "lab-and-imaging.pdf", "page": 2, "must": "booked in advance"}
+{"q": "How much is a follow-up consultation?", "source": "billing-and-insurance.pdf", "page": 1, "must": "30 dollars"}
+{"q": "Do you accept bank transfers?", "source": "billing-and-insurance.pdf", "page": 1, "must": "bank transfer"}
+{"q": "How long does MRI pre-approval take?", "source": "billing-and-insurance.pdf", "page": 2, "must": "five working days"}
+{"q": "My insurer is not on your list, what should I do?", "source": "billing-and-insurance.pdf", "page": 2, "must": "receipt"}
+{"q": "Do you sell contact lenses?", "source": null}
+{"q": "Who is the head surgeon?", "source": null}
+{"q": "Can I bring my dog?", "source": null}
+{"q": "Do you treat snake bites?", "source": null}
+{"q": "What is the capital of France?", "source": null}
