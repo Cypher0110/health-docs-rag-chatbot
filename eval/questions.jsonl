@@ -1,0 +1,25 @@
+{"q": "What time do you open on Saturday?", "source": "patient-guide.pdf", "page": 1, "must": "9:00 to 13:00"}
+{"q": "How much is the fee for a missed appointment?", "source": "patient-guide.pdf", "page": 1, "must": "20 dollars"}
+{"q": "How long are video appointments?", "source": "patient-guide.pdf", "page": 1, "must": "15 minutes"}
+{"q": "Can I get an interpreter?", "source": "patient-guide.pdf", "page": 2, "must": "no cost"}
+{"q": "Where can I park my car?", "source": "patient-guide.pdf", "page": 2, "must": "behind the building"}
+{"q": "What should I bring to my visit?", "source": "patient-guide.pdf", "page": 2, "must": "photo ID"}
+{"q": "How long do repeat prescriptions take?", "source": "patient-guide.pdf", "page": 3, "must": "two working days"}
+{"q": "How much do paper copies of my records cost?", "source": "patient-guide.pdf", "page": 3, "must": "5 dollars"}
+{"q": "Do you share my records with my employer?", "source": "patient-guide.pdf", "page": 3, "must": "written consent"}
+{"q": "How many hours should I fast before a blood test?", "source": "lab-and-imaging.pdf", "page": 1, "must": "8 hours"}
+{"q": "When are blood test results ready?", "source": "lab-and-imaging.pdf", "page": 1, "must": "two working days"}
+{"q": "Do I need an apointment for an x-ray?", "source": "lab-and-imaging.pdf", "page": 2, "must": "without an appointment"}
+{"q": "I have a pacemaker, can I have an MRI?", "source": "lab-and-imaging.pdf", "page": 2, "must": "Tell the imaging team"}
+{"q": "How long does an MRI scan take?", "source": "lab-and-imaging.pdf", "page": 2, "must": "30 to 45 minutes"}
+{"q": "Can I pay with a credit card?", "source": "billing-and-insurance.pdf", "page": 1, "must": "credit cards"}
+{"q": "What does a consultation cost?", "source": "billing-and-insurance.pdf", "page": 1, "must": "60 dollars"}
+{"q": "Is there a payment plan?", "source": "billing-and-insurance.pdf", "page": 1, "must": "six months"}
+{"q": "Which insurers do you work with directly?", "source": "billing-and-insurance.pdf", "page": 2, "must": "Northwind Health"}
+{"q": "Does an MRI need insurance pre-approval?", "source": "billing-and-insurance.pdf", "page": 2, "must": "pre-approval"}
+{"q": "How do I question a bill?", "source": "billing-and-insurance.pdf", "page": 2, "must": "billing@riverside.example"}
+{"q": "Do you offer dental implants?", "source": null}
+{"q": "Who won the football match yesterday?", "source": null}
+{"q": "What is the wifi password?", "source": null}
+{"q": "Do you have a swimming pool?", "source": null}
+{"q": "Can you recommend a good restaurant nearby?", "source": null}
